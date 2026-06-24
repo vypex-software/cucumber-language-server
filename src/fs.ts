@@ -12,6 +12,7 @@ export const glueExtByLanguageName: Record<LanguageName, string[]> = {
   python: ['.py'],
   rust: ['.rs'],
   go: ['.go'],
+  cpp: ['.cpp', '.cc', '.cxx', '.hpp'],
 }
 
 type ExtLangEntry = [string, LanguageName]
